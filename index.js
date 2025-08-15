@@ -21,7 +21,7 @@ const sortingSchema = new mongoose.Schema({
     category: String, 
 });
 
-const SortingAl = mongoose.model('SortingAl', sortingSchema);
+const SortingAl = mongoose.model('SortingAl', sortingSchema, 'SortingAl');
 
 app.get('/', async(req, res) => {
     try{
