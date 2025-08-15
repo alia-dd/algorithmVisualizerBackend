@@ -1,6 +1,3 @@
-# algorithmVisualizerBackend
-Algorithm visualizer project backend
-
 # Algorithm Visualization Backend
 
 This is the backend for the Algorithm Visualization App. It is built using **Node.js**, **Express**, and **MongoDB** with **Mongoose** for database management.
